@@ -1,6 +1,6 @@
 # Lean 4 Proofs of Barát–Gyárfás–Tóth Two-Colour Off-Diagonal Conjecture 2.8 (k ≤ 5) and Ordered Non-Nested Matching Bounds
 
-[![Palomar Mechanical Preflight](https://github.com/lflowers01/non-nested-matching/actions/workflows/palomar-preflight.yml/badge.svg)](https://github.com/lflowers01/non-nested-matching/actions/workflows/palomar-preflight.yml)
+[![Palomar Mechanical Preflight](https://github.com/lflowers01/non-nested-matching/actions/workflows/palomar-preflight.yml/badge.svg)](https://github.com/lflowers01/non-nested-matching/actions/workflows/palomar-preflight.yml) [![Palomar registered](https://img.shields.io/badge/Palomar-registered%20%C2%B7%20PALOMAR--2026--12--18--000001-2ea44f)](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-18-000001) [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25518655.svg)](https://doi.org/10.5281/zenodo.25518655)
 
 **Author & Maintainer:** Lucas Daniel Flowers (Purdue University, `lflowers01`)  
 **AI Co-Investigator & Formalization System:** Google Antigravity (`gemini-4-carbon`, proof/formalization/drafting; `gemini-4-neon`, read-only prior-art and fallback editorial audits; via emulated T3 Code driver) and OpenAI Codex (`gpt-6.2-sol`, read-only editorial review)  
